@@ -1,2 +1,0 @@
-# Building Vert from Source
-
