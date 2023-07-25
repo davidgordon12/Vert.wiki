@@ -9,7 +9,7 @@
 To begin building Vert, ensure you have cargo installed on your machine. Get it <a href="https://www.rust-lang.org/tools/install">here</a>. <br />
 
 Before you can compile, you'll also need to have tauri installed via cargo. This can be done by using cargo in the command line with 
-```cargo install create-tauri-app --locked``` <br /> See more <a href="https://tauri.app/v1/guides/getting-started/setup/">here</a>.
+```cargo install create-tauri-app --locked```. See more <a href="https://tauri.app/v1/guides/getting-started/setup/">here</a>.
 
 ## Clone the repo
 
